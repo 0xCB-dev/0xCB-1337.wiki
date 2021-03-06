@@ -7,3 +7,7 @@
 
 ## Download HEX
 
+* Select the latest release from [here](https://github.com/Conor-Burns/0xcb-1337/releases)
+* Or compile your own hex and continue with it
+
+## 
